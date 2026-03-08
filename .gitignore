@@ -1,0 +1,33 @@
+target/
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/resources/hibernate.cfg.xml
+!**/src/main/resources/hazelcast.xml
+!**/src/main/resources/hazelcast-client.xml
+!**/src/main/resources/hazelcast-spring.xml
+!**/src/main/resources/hazelcast-client-spring.xml
+!**/src/main/resources/hazelcast-wm.xml
+!**/src/main/resources/hazelcast-client-wm.xml
+!**/src/main/resources/hazelcast-hibernate.xml
+!**/src/main/resources/hazelcast-client-hibernate.xml
+*.class
+*.log
+*.ctxt
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# IDE
+.idea/
+*.iml
+.classpath
+.project
+.settings/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
